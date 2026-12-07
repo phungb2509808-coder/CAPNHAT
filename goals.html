@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mục tiêu tiết kiệm | Quản lý chi tiêu</title>
+    <link id="dynamicFavicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20128%20128'%3E%3Cpath%20d='M88%2044%20C102%2040,%20112%2050,%20104%2060%20C99%2066,%2095%2062,%20100%2057'%20fill='none'%20stroke='%232eb85c'%20stroke-width='5'%20stroke-linecap='round'/%3E%3Cpath%20d='M33%2042%20L26%2024%20L44%2035%20Z'%20fill='%231e8e44'/%3E%3Cpath%20d='M35%2042%20L30%2028%20L43%2037%20Z'%20fill='%232eb85c'/%3E%3Cpath%20d='M48%2031%20C52%2013,%2084%2013,%2084%2031%20L88%2037%20L44%2037%20Z'%20fill='%23facc15'%20stroke='%23eab308'%20stroke-width='2.5'/%3E%3Cpath%20d='M53%2031%20C55%2018,%2079%2018,%2079%2031%20Z'%20fill='%23fef08a'/%3E%3Cpath%20d='M24%2072%20C24%2046,%2046%2033,%2072%2034%20C94%2035,%20106%2050,%20105%2071%20C104%2086,%2095%2096,%2084%20100%20L86%20112%20L72%20112%20L69%20101%20L59%20101%20L56%20112%20L43%20112%20L45%2098%20C32%2094,%2024%2085,%2024%2072%20Z'%20fill='%232eb85c'/%3E%3Cellipse%20cx='17'%20cy='72'%20rx='8'%20ry='11'%20fill='%2358cc7e'/%3E%3Cellipse%20cx='15'%20cy='69'%20rx='2.2'%20ry='3.5'%20fill='%23166534'/%3E%3Cellipse%20cx='15'%20cy='76'%20rx='2.2'%20ry='3.5'%20fill='%23166534'/%3E%3Ccircle%20cx='42'%20cy='61'%20r='11'%20fill='%23ffffff'/%3E%3Ccircle%20cx='45'%20cy='62'%20r='4.5'%20fill='%23111827'/%3E%3Cpath%20d='M44%2088%20Q52%2086%2056%2076%20Q51%2083%2043%2085%20Z'%20fill='%23166534'/%3E%3Cpath%20d='M71%2021%20L73%2027%20L79%2029%20L73%2031%20L71%2037%20L69%2031%20L63%2029%20L69%2027%20Z'%20fill='%23ffffff'/%3E%3Cpath%20d='M82%2062%20L85%2072%20L95%2075%20L85%2078%20L82%2088%20L79%2078%20L69%2075%20L79%2072%20Z'%20fill='%23ffffff'/%3E%3C/svg%3E">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container header-inner">
+            <div class="logo">
+                <a href="index.html" data-route="home" class="logo-link">
+                    <svg class="logo-icon" viewbox="0 0 128 128" role="img" aria-label="Logo chú heo tiết kiệm Quản lý chi tiêu">
+                        <path d="M88 44 C102 40, 112 50, 104 60 C99 66, 95 62, 100 57" fill="none" stroke="#2eb85c" stroke-width="5" stroke-linecap="round"></path>
+                        <path d="M33 42 L26 24 L44 35 Z" fill="#1e8e44"></path>
+                        <path d="M35 42 L30 28 L43 37 Z" fill="#2eb85c"></path>
+                        <path d="M48 31 C52 13, 84 13, 84 31 L88 37 L44 37 Z" fill="#facc15" stroke="#eab308" stroke-width="2.5"></path>
+                        <path d="M53 31 C55 18, 79 18, 79 31 Z" fill="#fef08a"></path>
+                        <path d="M24 72 C24 46, 46 33, 72 34 C94 35, 106 50, 105 71 C104 86, 95 96, 84 100 L86 112 L72 112 L69 101 L59 101 L56 112 L43 112 L45 98 C32 94, 24 85, 24 72 Z" fill="#2eb85c"></path>
+                        <ellipse cx="17" cy="72" rx="8" ry="11" fill="#58cc7e"></ellipse>
+                        <ellipse cx="15" cy="69" rx="2.2" ry="3.5" fill="#166534"></ellipse>
+                        <ellipse cx="15" cy="76" rx="2.2" ry="3.5" fill="#166534"></ellipse>
+                        <circle cx="42" cy="61" r="11" fill="#ffffff"></circle>
+                        <circle cx="45" cy="62" r="4.5" fill="#111827"></circle>
+                        <path d="M44 88 Q52 86 56 76 Q51 83 43 85 Z" fill="#166534"></path>
+                        <path d="M71 21 L73 27 L79 29 L73 31 L71 37 L69 31 L63 29 L69 27 Z" fill="#ffffff"></path>
+                        <path d="M82 62 L85 72 L95 75 L85 78 L82 88 L79 78 L69 75 L79 72 Z" fill="#ffffff"></path>
+                    </svg>
+                    <span>Quản lý chi tiêu</span>
+                </a>
+                <button type="button" class="menu-icon" onclick="toggleMenu()" aria-label="Mở menu">☰</button>
+            </div>
+
+            <nav class="navbar" aria-label="Điều hướng chính">
+                <ul>
+                    <li><a href="index.html" data-route="home" class="nav-link">Trang chủ</a></li>
+                    <li><a href="goals.html" data-route="goals" class="nav-link active">Mục tiêu tiết kiệm</a></li>
+                    <li><a href="history.html" data-route="history" class="nav-link">Lịch sử giao dịch</a></li>
+                    <li><a href="report.html" data-route="report" class="nav-link">Báo cáo thống kê</a></li>
+                    <li><a href="login.html" data-route="login" class="nav-link">Đăng nhập</a></li>
+                    <li><a href="register.html" data-route="register" class="nav-link">Đăng ký</a></li>
+                    <li><a href="settings.html" data-route="settings" class="nav-link">Cài đặt</a></li>
+                </ul>
+            </nav>
+
+            <a href="settings.html" data-route="settings" class="header-user" title="Hồ sơ cá nhân">
+                <span class="user-avatar" id="headerUserAvatar">TK</span>
+                <span id="headerUserName">Tài khoản</span>
+            </a>
+        </div>
+    </header>
+
+    
+
+    <main>
+        <div class="container">
+            <div id="storageError" class="alert-box error hidden"></div>
+
+            <section id="page-goals" class="page-view" aria-label="Mục tiêu tiết kiệm">
+                <div class="page-header">
+                    <div>
+                        <h1>Mục tiêu tiết kiệm</h1>
+                        <p class="page-subtitle">Theo dõi và cập nhật các khoản tiết kiệm của bạn.</p>
+                    </div>
+                    <div class="header-actions">
+                        <div class="month-badge" id="currentMonth"></div>
+                        <button type="button" class="btn btn-primary" onclick="openModal()">+ Tạo mục tiêu</button>
+                    </div>
+                </div>
+
+                <section class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-label">Tổng đã tiết kiệm</div>
+                        <div class="summary-value" id="totalSaved">0 đ</div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-label">Tổng mục tiêu</div>
+                        <div class="summary-value" id="totalTarget">0 đ</div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-label">Tiến độ chung</div>
+                        <div class="summary-value" id="overallPercent">0%</div>
+                        <div class="summary-sub" id="goalCountText">0 mục tiêu</div>
+                    </div>
+                </section>
+
+                <div class="section-intro">
+                    <div>
+                        <h2>Khoản tiết kiệm của bạn</h2>
+                        <p>Danh sách các khoản tiết kiệm bạn đang theo dõi.</p>
+                    </div>
+                    <button type="button" class="btn btn-sm" id="restoreSampleGoalsBtn" onclick="restoreSampleGoals()">Tải mục tiêu mẫu</button>
+                </div>
+
+                <div class="goal-list" id="goalContainer"></div>
+            </section>
+
+            
+        </div>
+    </main>
+
+    <div id="goalModal" class="modal" onclick="handleOutsideClick(event, 'goalModal')">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Thêm mục tiêu mới</h3>
+                <button type="button" class="close-btn" onclick="closeModal()" aria-label="Đóng">×</button>
+            </div>
+            <form id="goalForm">
+                <div class="form-group">
+                    <label for="goalName">Tên mục tiêu</label>
+                    <input type="text" id="goalName" placeholder="Ví dụ: Mua laptop, quỹ dự phòng..." required>
+                </div>
+                <div class="form-group">
+                    <label for="targetAmount">Số tiền mục tiêu</label>
+                    <input type="number" id="targetAmount" min="1" step="1" placeholder="Ví dụ: 1000000" required>
+                </div>
+                <div class="form-group">
+                    <label for="currentAmount">Số tiền hiện tại</label>
+                    <input type="number" id="currentAmount" min="0" step="1" value="0" placeholder="0" required>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn" onclick="closeModal()">Hủy</button>
+                    <button type="submit" class="btn btn-primary">Tạo mục tiêu</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+
+<div id="depositModal" class="modal" onclick="handleOutsideClick(event, 'depositModal')">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="depositModalTitle">Cập nhật tiết kiệm</h3>
+                <button type="button" class="close-btn" onclick="closeDepositModal()" aria-label="Đóng">×</button>
+            </div>
+            <form id="depositForm">
+                <div class="form-group">
+                    <label for="depositAmount">Số tiền cộng thêm</label>
+                    <input type="number" id="depositAmount" min="1" step="1" placeholder="Nhập số tiền muốn thêm..." required>
+                    <div class="quick-amounts">
+                        <button type="button" class="btn btn-sm" onclick="addQuickAmount(100000)">+100.000</button>
+                        <button type="button" class="btn btn-sm" onclick="addQuickAmount(500000)">+500.000</button>
+                        <button type="button" class="btn btn-sm" onclick="addQuickAmount(1000000)">+1.000.000</button>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn" onclick="closeDepositModal()">Hủy</button>
+                    <button type="submit" class="btn btn-primary">Xác nhận cộng</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    
+
+<div id="confirmModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="confirmModalTitle">Xác nhận thao tác</h3>
+                <button type="button" class="close-btn" id="closeConfirmBtn" aria-label="Đóng">×</button>
+            </div>
+            <p id="confirmModalMessage" style="margin-bottom: 16px; color: inherit;"></p>
+            <div class="modal-footer">
+                <button type="button" class="btn" id="cancelConfirmBtn">Hủy</button>
+                <button type="button" class="btn btn-danger" id="okConfirmBtn">Đồng ý</button>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <div class="toast" id="toast" role="status"></div>
+
+    
+
+    <button type="button" class="floating-support-btn" onclick="openQuickTxModal()" title="Thêm giao dịch nhanh hoặc xem hướng dẫn" aria-label="Hỗ trợ và thêm giao dịch nhanh">
+        <span>?</span>
+        <span>Support</span>
+    </button>
+
+    
+
+    <footer id="footer">
+        <div class="container footer-nav">
+            <div>
+                <h3>Quản lý chi tiêu</h3>
+                <p>Ứng dụng ghi chép thu chi hằng ngày, theo dõi mục tiêu tiết kiệm và xem báo cáo cá nhân.</p>
+            </div>
+            <div>
+                <h3>Chức năng</h3>
+                <ul>
+                    <li><a href="index.html" data-route="home">Trang chủ</a></li>
+                    <li><a href="goals.html" data-route="goals">Mục tiêu tiết kiệm</a></li>
+                    <li><a href="history.html" data-route="history">Lịch sử giao dịch</a></li>
+                    <li><a href="report.html" data-route="report">Báo cáo thống kê</a></li>
+                    <li><a href="settings.html" data-route="settings">Cài đặt</a></li>
+                </ul>
+            </div>
+            <div>
+                <h3>Tài khoản</h3>
+                <ul>
+                    <li><a href="login.html" data-route="login">Đăng nhập</a></li>
+                    <li><a href="register.html" data-route="register">Đăng ký</a></li>
+                    <li>Đồ án môn CT188 - Nhập môn Lập trình Web</li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    
+
+    <script src="js/scripts.js"></script>
+</body>
+</html>
